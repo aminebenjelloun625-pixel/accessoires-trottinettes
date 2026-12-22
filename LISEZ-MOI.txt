@@ -1,0 +1,16 @@
+SITE ACCESSOIRES TROTTINETTES — PANIER WHATSAPP
+
+Le site contient :
+- Français / العربية
+- Vente au détail et en gros
+- Panier avec ajout, suppression et modification des quantités
+- Choix du type de commande : détail ou gros
+- Nom, ville et message facultatifs
+- Envoi du récapitulatif complet vers WhatsApp : +212 771 531 296
+- Emplacements réservés aux photos et aux prix réels
+
+Publication gratuite depuis un téléphone :
+1. Décompressez ce ZIP avec l'application Fichiers.
+2. Ouvrez https://app.netlify.com/drop dans Chrome et connectez-vous.
+3. Téléversez le dossier décompressé contenant index.html (pas le ZIP).
+4. Netlify vous donnera l'adresse publique du site.
